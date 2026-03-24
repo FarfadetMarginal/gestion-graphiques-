@@ -1,0 +1,90 @@
+$r1: hsl(10, 79%, 65%);
+$b1: hsl(186, 34%, 65%);
+
+
+$mar1: hsl(25, 47%, 15%);
+$mar2: hsl(28, 10%, 53%);
+$mar3: hsl(26, 66%, 93%);
+
+.recharts-wrapper svg {
+  outline: none;
+}
+
+svg *:focus {
+  outline: none;
+}
+
+
+*{
+    margin: 0;
+    font-family: "DM sans";
+}
+
+body{
+    background-color: $mar3;
+}
+
+section{
+    width: 440px;
+    justify-self: center;
+    
+}
+
+.d1{
+    background-color: $r1;
+    display: flex;
+    justify-content: space-between;
+    padding: 25px;
+    border-radius: 16px;
+    color: white;
+    margin-bottom: 25px;
+    margin-top: 55px;
+}
+
+.d2{
+    background-color:white;
+    border-radius: 16px;
+    padding: 25px;
+    color: $mar1;
+}
+
+.p1{
+    color: $mar3;
+}
+
+.p2{
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.p3{
+    color: $mar2;
+    font-size: 16px;
+}
+
+.p4{
+    font-size: 36px;
+    font-weight: 700;
+}
+
+.p5{
+
+    font-weight: 600;
+}
+
+.div9{
+    display: flex;
+    justify-content: space-between;
+    align-items: self-end;
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+hr{
+    border-color: $mar3;
+    border-style: solid;
+    border-width: 1px;
+    margin-top: 15px;
+    margin-bottom: 20px;
+}
+
